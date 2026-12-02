@@ -24,10 +24,17 @@ jobs:
           cache: npm
       - name: Instalar dependencias
         run: npm ci
+      - name: Ejecutar cobertura
+        run: npm run coverage
+      - name: Guardar coverage
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage
+          path: coverage/
       - name: Usar lint
         run: npm run lint
       - name: Revisar format:check
         run: npm run format:check
       - name: Realizar test:unit
         run: npm run test:unit
-      # TODO: tres steps distintos: lint, format:check y test:unit
