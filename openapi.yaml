@@ -28,7 +28,7 @@ paths:
         '200': { description: OK }
   /tasks:
     get:
-      operationId: listTasks
+  operationId: listTasks
       summary: Lista las tareas
       responses:
         '200': { description: Lista de tareas }
