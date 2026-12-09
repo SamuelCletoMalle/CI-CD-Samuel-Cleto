@@ -25,4 +25,3 @@ jobs:
         run: npm ci
       - name: Ejecutar la auditoria
         run: npm run audit:ci
-
